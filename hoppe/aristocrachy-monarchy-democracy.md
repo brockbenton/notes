@@ -23,6 +23,13 @@ Following from our understanding of the former, conflict resolution is the inevi
 
 Schools of political philosophy can be seen as potential solutions towards the case of recognized settlement. Any society, then, faces two questions: (1) by what rule is a conflict decided, and (2) who applies that rule? Take the rule as given (first use, with the burden of proof on whoever challenges present possession). The question then becomes which arrangement of arbiters applies it best. In particular, Hoppe wants to analyze the differences between the cases of aristocracy, monarchy, and democracy. For each school, we want to answer each of the following sub-questions: (a) can the arbiter judge cases in which he's a party, (b) does the arbiter apply existing law, or can he legislate new law, (c) can people take their disputes to a different arbiter, and (d) does the arbiter own the position, and so have a stake in its long-term value, or is he a temporary caretaker? 
 
+| Criterion | Aristocracy | Monarchy | Democracy |
+|---|---|---|---|
+| **(a) Judges own cases?** | No | Yes | Yes |
+| **(b) Applies or makes law?** | Applies (custom) | Increasingly makes | Makes (legislation) |
+| **(c) Can choose another arbiter?** | Yes | No (emigration only) | No (emigration only) |
+| **(d) Owner or caretaker?** | Neither (reputation) | Owner | Caretaker |
+
 **Aristocracy** 
 * a: 
 * b: 
