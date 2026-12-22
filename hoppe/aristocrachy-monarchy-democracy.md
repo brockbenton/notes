@@ -26,17 +26,21 @@ A1. (Assumption)   Parties prefer recognized settlement to force.
 C2. (C1, A1)       Society requires (i) a rule R deciding conflicts and (ii) an arbiter J applying R.
 ```
 
-Schools of political philosophy can be seen as potential solutions towards the case of recognized settlement. Consequently, any and every society faces two questions: (1) by what rule is a conflict decided, and (2) who applies that rule? Take the rule as given (first use, with the burden of proof on whoever challenges present possession), and instead focus on the application of said rule. Three of the most broad and popular applications of rules include the cases of aristocracy, monarchy, and democracy. For each school, we want to answer each of the following sub-questions: (a) can the arbiter judge cases in which he's a party, (b) does the arbiter apply existing law, or can he legislate new law, (c) can people take their disputes to a different arbiter, and (d) does the arbiter own the position, and so have a stake in its long-term value, or is he a temporary caretaker? 
+It is important to understand that any and every society faces two questions: (1) by what rule is a conflict decided, and (2) who applies that rule? Take the rule as given (first use, with the burden of proof on whoever challenges present possession), and instead focus on the application of said rule. Three of the most broad and popular methods to apply this rule include the cases of aristocracy, monarchy, and democracy. For each method, we want to answer each of the following sub-questions: (a) can the arbiter judge cases in which he's a party, (b) does the arbiter apply existing law, or can he legislate new law, (c) can people take their disputes to a different arbiter, and (d) does the arbiter own the position, and so have a stake in its long-term value, or is he a temporary caretaker? 
 
 #### Aristocracy
+
+An aristocracy is governance by a small, privileged group, traditionally regarded as the people best qualified to rule. Those given the opportunity to be apart of the aristocratic class are only recognized due to an immense degree of intelligence, bravery, responsibility, or combination thereof. In a fully capitalist society, which is to rightfully imply a non-state society, aristocracy is the nature-born method of governance. At face value this might be contradictory - a non-state society *governed* by a particular group of individuals - but rest assured, this is completely nature. In a Hoppean private city model, the aristocratic class would be the dominating insurance agency. 
 
 
 
 #### Monarchy
 
-
+A monarchy is 
 
 #### Democracy
+
+A democracy is 
 
 
 
