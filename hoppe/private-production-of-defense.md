@@ -4,38 +4,48 @@ https://cdn.mises.org/The%20Private%20Production%20of%20Defense_3.pdf
 
 ## Chapter 1: The Private Production of Defense
 
-A few starting definitions,
-* *D1.* $A$ and $B$ are individuals who own property.
-* *D2.* $S= \{s_1, \dots, s_n \}$ is a sovereign: a set of individuals, with $A, B \notin S$, holding two powers:
-  * *D2a (monopoly).* $A$ and $B$ may seek protection only from $S$.  
-  * *D2b (taxation).* $S$ unilaterally sets what $A$ and $B$ pay.
-* *D3.* To protect $X$ is to prevent nonconsensual takings of $X$'s property, whoever the taker is.
+Goods are scarce, and that alone makes conflict possible. If two people want the same thing and cannot both have it, one must go without, or they must fight. Any theory of social order has to say how such conflicts are kept from becoming violent.
 
-And an axiom, 
-* *A1.* Goods are scarce, so conflict among coexisting individuals is always possible (see ch. 2 of *A Theory of Socialism and Capitalism* by Hoppe; see ch. 13 of *Leviathan* by Hobbes, paraphrased: two men who want the same thing, but can't both have it, become enemies).
+Hobbes's answer is the sovereign. Let $A$ and $B$ be two individuals who own property.
 
-Hobbes's *core argument* is as follows, 
-* *H1.* *Homo homini lupus*, or man is a wolf to man. 
-* *H2.* Without a common enforcer, security is underproduced and conflict is permanent. (that men will persist in a state of barbaric aggression, with peace never attainable). 
-* *H3.* Peace between any two parties requires a third party as an arbiter.
-* *H4.* That third party must be a sovereign *(D2)*. 
-* *HC.* $S$ makes $A$ and $B$ more secure.
+> **Definition.** A *sovereign* $S$ is a group of individuals, where $A, B \notin S$, with two powers: (1) $A$ and $B$ may seek protection only from $S$ and (2) $S$ alone decides what $A$ and $B$ must pay.
 
-Hoppe aims to defeat the above argumentation through the means of four core critiques.
+His argument then runs as follows:
+> **P1.** Man is a wolf to man: people aggress when it pays.
+> 
+> **P2.** So without a common enforcer, security is underproduced and conflict never ends.
+> 
+> **P3.** Peace between any two parties therefore requires a third party above them.
+> 
+> **P4.** That third party must be a sovereign.
+>
+> **∴** $A$ and $B$ are more secure under $S$ than without it.
 
-#### Critique 1: The Sovereign is also a Wolf
+But is this an accurate depiction of what follows if men are actually wolves?
 
-* *P1.* Every member of $S$ is an individual who owns property *(D2)*. 
-* *P2.* $S$ is disposed to aggress when it pays *(H1, P4)*.
-* *P3.* $A$ and $B$ have no recourse against $S$ except $S$ itself *(D2a)*.
-* *P4.* $S$ can fund itself at the expense of individuals $A$ and $B$ without their consent *(D2b)*.
-* *C1.* $S$ relocates the threat in *H1* rather than removing it *(P2-P4)*. 
+### Critique 1: The sovereign is also a wolf.
 
-#### Critique 2: The Sovereign is an Expropriating Protector
+*If P1 is true,* $S$ *relocates the threat of aggression rather than removing it.*
 
-#### Critique 3: There exists no such Contractual Rescue
+As our definition states, the sovereign is simply a group of individuals - and according to Hobbes, all such individuals are barbaric in their nature. This would suggest that the sovereign is not some sort of moral beacon that is able to effectively arbritate in the first place. 
 
-#### Critique 4: There is a natural and perpetual regression present within the argument. 
+### Critique 2: The sovereign is an expropriating protector (a contradiction).
+
+$S$ *must do to* $A$ *and* $B$ *the very thing it exists to prevent.*
+
+Not only is the sovereign is subsidized off the expropriation of the private property of other individuals, but $S$ must take violent measures to ensure $A$ and $B$ are unable to seek other competing sovereigns. 
+
+### Critique 3: There exists no such contractual rescue.
+
+*The powers of* $S$ *cannot be presumed to rest on consent.*
+
+Consider what $A$ and $B$ would be agreeing to: that their protector may decide, permanently, what to charge and how much protection to provide, while they may never go elsewhere. It is difficult to imagine a rational person signing such a contract.
+
+### Critique 4: There is a natural and perpetual regression present within the argument.
+
+*Either peace is impossible, or P3 is false.*
+
+If peace between two parties of individuals requires a third above them, then peace between two parties of sovereigns requires a third above them, and then peace between two parties of super-sovereigns requires a third above them, and... a continual regression that can only end with a godlike-sovereign, or in other words: an absolute world government. 
 
 ## Chapter 2: The Empirical Evidence
 
