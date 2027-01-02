@@ -30,6 +30,6 @@ In this case, the king would have the final word in every dispute, including his
 
 Remove ownership from monarchy and you are given democracy. The envy that the king had once stirred against the nobles is eventually turned on him, under the banner of equality before the law - entry into government is not only free but encouraged.
 
-The state's own courts still decide disputes that involve the state, and continue to make law, but now he is now a caretaker that holds office for merely a term and can neither sell it nor pass it on, so whatever he leaves untouched goes to his successor.
+The state's own courts still decide disputes that involve the state, and continue to make law, but now he is now a caretaker that holds office for merely a term and can neither sell it nor pass it on. Whatever he leaves untouched goes to his successor, so he has every reason to take what he can now. Where the king had cause to exploit in moderation, the caretaker has cause to exploit heavily.
 
 The concluding message: What is usually told as a story of progress is, for Hoppe, one of decay.
